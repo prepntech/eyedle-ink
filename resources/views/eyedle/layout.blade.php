@@ -33,7 +33,6 @@
             <a class="brand" href="{{ route('home') }}">EYEDLE INK</a>
             <p>Independent tattooing by Shanna<br>New Brunswick, NJ · By appointment</p>
             <a href="mailto:{{ config('eyedle.email') }}">{{ config('eyedle.email') }}</a>
-            <a href="{{ route('consent.form') }}">Tattoo consent</a>
             <a href="{{ route('staff.records') }}">Staff</a>
         </div>
     </footer>
